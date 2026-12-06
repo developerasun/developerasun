@@ -32,11 +32,11 @@ Ideation -> Building -> Beta -> Live/Archived
 
 <ul align="left">
 <!-- BLOG-POST-LIST:START -->
+<li>Dec 05, 2026 — <a href='https://nichejuice.com/kits/expense-categorization-from-bank-csvs?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Kit] Expense Categorization from Bank CSVs</a></li>
 <li>Dec 03, 2026 — <a href='https://nichejuice.com/blog/series/niche-or-miss/find-the-riskiest-assumption-in-your-business?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Blog] Find the Riskiest Assumption in Your Business</a></li>
 <li>Nov 29, 2026 — <a href='https://nichejuice.com/blog/series/build-in-public/why-solopreneurs-need-a-weekly-strategy-session?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Blog] Why Solopreneurs Need a Weekly Strategy Session</a></li>
 <li>Nov 28, 2026 — <a href='https://nichejuice.com/kits/bill-allocation-for-each-paycheck?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Kit] Bill Allocation for Each Paycheck</a></li>
 <li>Nov 25, 2026 — <a href='https://nichejuice.com/blog/series/niche-or-miss/are-people-already-paying-to-solve-this-problem?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Blog] Are People Already Paying to Solve This Problem?</a></li>
-<li>Nov 23, 2026 — <a href='https://nichejuice.com/blog/series/build-in-public/my-coding-agent-is-already-better-than-me?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Blog] My Coding Agent Is Already Better Than Me</a></li>
 
 <!-- BLOG-POST-LIST:END -->
 </ul>
