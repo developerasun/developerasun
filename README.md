@@ -30,11 +30,11 @@ Ideation -> Building -> Beta -> Live/Archived
 
 <ul align="left">
 <!-- BLOG-POST-LIST:START -->
+<li>Dec 14, 2026 — <a href='https://nichejuice.com/blog/series/build-in-public/am-i-being-lazy-or-just-avoiding-the-work-that-ships?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Blog] Am I Being Lazy or Just Avoiding the Work That Ships?</a></li>
 <li>Dec 12, 2026 — <a href='https://nichejuice.com/kits/no-mans-sky-session-planner?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Kit] No Man&#39;s Sky Session Planner</a></li>
 <li>Dec 10, 2026 — <a href='https://nichejuice.com/blog/series/niche-or-miss/micro-saas-freemium-pricing-what-should-be-free?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Blog] Micro SaaS Freemium Pricing: What Should Be Free?</a></li>
 <li>Dec 07, 2026 — <a href='https://nichejuice.com/blog/series/build-in-public/how-i-reduced-content-distribution-friction-with-threads-and-discord?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Blog] How I Reduced Content Distribution Friction with Threads and Discord</a></li>
 <li>Dec 05, 2026 — <a href='https://nichejuice.com/kits/expense-categorization-from-bank-csvs?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Kit] Expense Categorization from Bank CSVs</a></li>
-<li>Dec 03, 2026 — <a href='https://nichejuice.com/blog/series/niche-or-miss/find-the-riskiest-assumption-in-your-business?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=content_distribution&amp;utm_content=latest_content'>[Blog] Find the Riskiest Assumption in Your Business</a></li>
 
 <!-- BLOG-POST-LIST:END -->
 </ul>
